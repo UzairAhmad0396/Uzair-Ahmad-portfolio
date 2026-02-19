@@ -36,3 +36,31 @@ The website includes smooth animations, scroll reveal effects, and a clean dark 
 ├── style.css
 ├── script.js
 └── assets
+
+
+
+---
+
+## 📸 Sections Included
+
+- Hero Section  
+- Services  
+- Projects  
+- Skills  
+- Resume  
+- Footer  
+
+---
+
+## 👨‍💻 Author
+
+**Uzair Ahmad**  
+Full Stack Developer  
+📍 Mardan, Pakistan  
+
+---
+
+## 📌 Live Demo
+
+(uadeveloper.netlify.app)
+

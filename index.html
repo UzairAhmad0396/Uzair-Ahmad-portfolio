@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo-section">
+            <img src="assets/ua-logo.png" alt="LA Logo" class="brand-logo">
+        </div>
+
+        <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#resume" class="nav-link">Resume</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+        </ul>
+
+       
+    </div>
+</nav>
+
+<main>
+  <!-- Hero Section -->
+    <section class="hero-section">
+    <div class="hero-container">
+        <div class="hero-img-box reveal" style="--delay: 0.1s">
+            <img src="assets/uzair.jpeg" alt="Uzair Ahmad" class="hero-img">
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-name reveal" style="--delay: 0.3s">Uzair Ahmad</h1>
+            <p class="hero-title reveal" style="--delay: 0.5s">Full Stack Developer</p>
+            <p class="hero-desc reveal" style="--delay: 0.7s">
+                "Hi, I'm Uzair Ahmad, a Full-Stack Web Developer. I specialize in building clean frontend designs with React and Bootstrap and powerful backends using PHP and MySQL."
+            </p>
+            
+            <div class="hero-btns reveal" style="--delay: 0.9s">
+                <a href="#projects" class="btn-primary">View My Work</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+ <section class="services-section" id="services">
+    <div class="container">
+        <h2 class="section-title reveal">Services</h2>
+        
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="icon-box">
+                    <i class="fas fa-microchip"></i> </div>
+                <h3>Frontend Developer</h3>
+                <p>"I create modern, interactive, and fast-loading user interfaces using React.js By combining clean JavaScript logic"</p>
+                <a href="#" class="see-more">See More</a>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon-box">
+                    <i class="fas fa-laptop-code"></i> </div>
+                <h3>Responsive Web Design</h3>
+                <p>Using HTML5 and CSS3, I build websites that look perfect on every device. Whether your</p>
+                <a href="#" class="see-more">See More</a>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon-box">
+                    <i class="fas fa-terminal"></i> </div>
+                <h3>Backend Development</h3>
+                <p>"I handle the 'behind-the-scenes' of your application using PHP. From user authentication to complex"</p>
+                <a href="#" class="see-more">See More</a>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon-box">
+                    <i class="fas fa-database"></i> </div>
+                <h3>Database Management</h3>
+                <p>Data is the heart of any application. I specialize in designing and managing MySQL databases.</p>
+                <a href="#" class="see-more">See More</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Porject Section  -->
+
+<section class="projects-section" id="projects">
+    <div class="container">
+        <div class="header-content reveal">
+            <h2 class="section-title">My Projects</h2>
+            <p class="section-subtitle">A showcase of my latest web development work</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card reveal">
+                <div class="project-img">
+                    <img src="ecommerce.png" alt="E-commerce Project">
+                    <div class="project-overlay">
+                        <button class="view-btn">View Demo</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Electronic E-commerce</h3>
+                    <p>A full-featured electronic store with cart functionality.</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-img">
+                    <img src="dashboard.png" alt="Admin Dashboard">
+                    <div class="project-overlay">
+                        <button class="view-btn">View Demo</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Admin Dashboard</h3>
+                    <p>Modern dashboard with real-time data visualization.</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-img">
+                    <img src="laptop-ui.png" alt="Laptop UI Project">
+                    <div class="project-overlay">
+                        <button class="view-btn">View Demo</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Portfolio Website</h3>
+                    <p>Fully responsive personal portfolio with smooth animations.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+
+<section class="skills-section" id="skills">
+    <div class="container">
+        <div class="header-content reveal">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">The technologies I use to bring ideas to life.</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card reveal">
+                <div class="skill-icon" style="color: #00d2ff;"><i class="fab fa-react"></i></div>
+                <h3>React.js</h3>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="50%" style="background: #00d2ff;"></div>
+                </div>
+                <span class="skill-perc">50%</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <div class="skill-icon" style="color: #ffc107;"><i class="fab fa-js"></i></div>
+                <h3>JavaScript</h3>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="80%" style="background: #ffc107;"></div>
+                </div>
+                <span class="skill-perc">80%</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <div class="skill-icon" style="color: #4f5b93;"><i class="fab fa-php"></i></div>
+                <h3>PHP (Backend)</h3>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="75%" style="background: #4f5b93;"></div>
+                </div>
+                <span class="skill-perc">75%</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <div class="skill-icon" style="color: #4479a1;"><i class="fas fa-database"></i></div>
+                <h3>MySQL</h3>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="70%" style="background: #4479a1;"></div>
+                </div>
+                <span class="skill-perc">70%</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <div class="skill-icon" style="color: #7952b3;"><i class="fab fa-bootstrap"></i></div>
+                <h3>Bootstrap</h3>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="90%" style="background: #7952b3;"></div>
+                </div>
+                <span class="skill-perc">90%</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- resume Section -->
+
+<section class="resume-section" id="resume">
+    <div class="container">
+        <div class="header-content reveal">
+            <h2 class="section-title yellow-text">Resume</h2>
+            <p class="section-subtitle">My professional journey and educational background</p>
+        </div>
+
+        <div class="resume-grid">
+            <div class="resume-col reveal">
+                <h3 class="col-title exp-color">Experience</h3>
+                
+                <div class="resume-item">
+                    <h4>Frontend Developer (Intern)</h4>
+                    <span class="date">2025 - Present</span>
+                    <p>Working with <strong>React</strong> and <strong>Bootstrap</strong> to build responsive user interfaces and integrating REST APIs.</p>
+                </div>
+
+                <div class="resume-item">
+                    <h4>Freelance Web Developer</h4>
+                    <span class="date">2025 - 2026</span>
+                    <p>Developed custom websites using <strong>PHP</strong> and <strong>MySQL</strong> for small business clients.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="resume-btn-box reveal">
+            <a href="assets/Uzair CV.pdf" class="btn-download" download>
+                <i class="fas fa-download"></i> Download My CV
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- fOOTER -->
+<footer class="main-footer reveal">
+    <div class="footer-container">
+        <div class="footer-col">
+            <h3 class="footer-brand">UZAIR AHMAD</h3>
+            <p class="footer-about">
+                A passionate Full-Stack Developer specializing in React, PHP, and MySQL. 
+                Building digital solutions that matter.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h3 class="footer-title">LINKS</h3>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3 class="footer-title">CONTACT</h3>
+            <ul class="contact-list">
+                <li><i class="fas fa-map-marker-alt icon-blue"></i> Mardan, Pakistan</li>
+                <li><i class="fas fa-envelope icon-blue"></i> ua9690396@gmail.com</li>
+                <li><i class="fas fa-phone-alt icon-blue"></i> +92 342 9192311</li>
+            </ul>
+        </div>
+    </div>
+
+    <hr class="footer-divider">
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Copyright: <a href="#" class="copyright-link">uadeveloper.netlify.app</a></p>
+        <div class="footer-socials">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+</footer>
+</main>
+
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>
